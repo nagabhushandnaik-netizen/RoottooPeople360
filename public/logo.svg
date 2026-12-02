@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 190" role="img" aria-labelledby="title desc">
+<title id="title">Roottoo People360</title><desc id="desc">People360 HRMS logo, powered by Roottoo Innovation</desc>
+<defs>
+ <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1769B5"/><stop offset=".62" stop-color="#13A6A0"/><stop offset="1" stop-color="#1769B5"/></linearGradient>
+</defs>
+<g transform="translate(16 15)">
+ <circle cx="78" cy="78" r="62" fill="none" stroke="#DCEBFA" stroke-width="14"/>
+ <path d="M78 16 A62 62 0 1 1 29 116" fill="none" stroke="#1769B5" stroke-width="13" stroke-linecap="round"/>
+ <path d="M78 42 A36 36 0 1 0 106 101" fill="none" stroke="#13A6A0" stroke-width="11" stroke-linecap="round"/>
+ <circle cx="78" cy="78" r="11" fill="#1769B5"/>
+ <circle cx="78" cy="16" r="7" fill="#13A6A0"/>
+ <circle cx="132" cy="94" r="7" fill="#1769B5"/>
+ <circle cx="31" cy="117" r="7" fill="#13A6A0"/>
+</g>
+<text x="185" y="88" font-family="Inter,Arial,sans-serif" font-size="65" font-weight="750" fill="#102B50">Roottoo</text>
+<text x="185" y="145" font-family="Inter,Arial,sans-serif" font-size="56" font-weight="750" fill="#1769B5">People<tspan fill="#13A6A0">360</tspan></text>
+<text x="190" y="174" font-family="Inter,Arial,sans-serif" font-size="15" letter-spacing="3" fill="#64748B">POWERED BY ROOTTOO INNOVATION</text>
+</svg>
